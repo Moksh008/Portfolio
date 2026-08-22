@@ -21,7 +21,7 @@ const About = () => {
           <div className="z-10">
             <p className="headtext">Hi, I'm Moksh Kulshrestha</p>
             <p className="subtext">
-              HackIndia Spark 7 Winners 🏆 | Aspiring AI&ML Engineer And Software Engineer | Python, SQL, React , Blockchain , Solidity, Full stack Development and Cybersecurity
+              AI/ML Engineer with 1+ years experience building ML, Deep Learning, NLP & GenAI systems. 🏆 1st Place GenAI Hackathon IIT Bhubaneswar | B.E. CS (AI & SE) @ Chitkara Univ (CGPA 9.11/10).
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
@@ -33,46 +33,46 @@ const About = () => {
             className="flex items-center justify-center w-full h-full"
           >
             <p className="flex items-end text-5xl text-gray-500">
-              CODE IS CRAFT
+              AI & ML CRAFT
             </p>
             <Card
               style={{ rotate: "75deg", top: "30%", left: "20%" }}
-              text="HTML CSS"
+              text="PyTorch"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-30deg", top: "60%", left: "45%" }}
-              text="React"
+              text="LangChain"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "90deg", bottom: "30%", left: "70%" }}
-              text="Tailwind CSS"
+              text="GraphRAG"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "55%", left: "0%" }}
-              text="JavaScript"
+              text="Python"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "20deg", top: "10%", left: "38%" }}
-              text="web3"
+              text="Neo4j"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "30deg", top: "70%", left: "70%" }}
-              image="assets/logos/csharp-pink.png"
+              text="FastAPI"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "70%", left: "25%" }}
-              image="assets/logos/dotnet-pink.png"
+              text="Docker"
               containerRef={grid2Container}
             />
             <Card
               style={{ rotate: "-45deg", top: "5%", left: "10%" }}
-              image="assets/logos/blazor-pink.png"
+              text="React"
               containerRef={grid2Container}
             />
           </div>
@@ -80,9 +80,9 @@ const About = () => {
         {/* Grid 3 */}
         <div className="grid-black-color grid-3">
           <div className="z-10 w-[50%]">
-            <p className="headtext">Time Zone</p>
+            <p className="headtext">Location & Remote</p>
             <p className="subtext">
-              I'm based in Mars, and open to remote work worldwide 😉
+              Based in Rajpura / Punjab, India — open to remote AI/ML engineering roles worldwide 🌍
             </p>
           </div>
           <figure className="absolute left-[30%] top-[10%]">
@@ -93,7 +93,7 @@ const About = () => {
         <div className="grid-special-color grid-4">
           <div className="flex flex-col items-center justify-center gap-4 size-full">
             <p className="text-center headtext">
-              Do you want to start a project together?
+              Do you want to build intelligent AI systems together?
             </p>
             <CopyEmailButton />
           </div>
@@ -101,11 +101,9 @@ const About = () => {
         {/* Grid 5 */}
         <div className="grid-default-color grid-5">
           <div className="z-10 w-[50%]">
-            <p className="headText">Tech Stack</p>
+            <p className="headtext">Core Stack</p>
             <p className="subtext">
-              I specialize in a variety of languages, frameworks, and tools that
-              allow me to build robust and scalable applications like JavaScript,
-              React, SQL, Python, and more.
+              Specialized in PyTorch, TensorFlow, LangChain, Neo4j GraphRAG, Python, NestJS, Docker, Azure, and modern full-stack web architectures.
             </p>
           </div>
           <div className="absolute inset-y-0 md:inset-y-9 w-full h-full start-[50%] md:scale-125">
