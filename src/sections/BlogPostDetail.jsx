@@ -222,32 +222,46 @@ const BlogPostDetail = () => {
 
       {/* Embedded LinkedIn Post Card */}
       {post.linkedinUrl && (
-        <div className="my-8 p-6 rounded-2xl bg-[#0c102a] border border-[#0077b5]/30 shadow-xl space-y-4">
-          <div className="flex items-center justify-between">
+        <div className="my-8 p-6 rounded-2xl bg-[#0c102a] border border-[#0077b5]/40 shadow-2xl space-y-4 relative overflow-hidden group">
+          <div className="absolute top-0 right-0 p-3 opacity-10 group-hover:opacity-20 transition-opacity">
+            <svg className="w-24 h-24 fill-current text-sky-400" viewBox="0 0 24 24">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+          </div>
+
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 relative z-10">
             <div className="flex items-center gap-3">
               <img
                 src="/assets/image.png"
                 alt="Moksh Kulshrestha"
-                className="w-11 h-11 rounded-full object-cover border border-white/20"
+                className="w-12 h-12 rounded-full object-cover border-2 border-white/20 shadow-md"
               />
               <div>
-                <h4 className="font-bold text-white text-sm">Moksh Kulshrestha</h4>
+                <div className="flex items-center gap-2">
+                  <h4 className="font-bold text-white text-base">Moksh Kulshrestha</h4>
+                  <span className="text-xs px-2 py-0.5 rounded bg-[#0077b5]/20 text-sky-300 font-medium">LinkedIn Post</span>
+                </div>
                 <p className="text-xs text-neutral-400">AI/ML Developer · HackIndia National Finalist</p>
               </div>
             </div>
+
             <a
               href={post.linkedinUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-1.5 text-xs font-semibold rounded-full bg-[#0077b5] hover:bg-[#005e93] text-white transition-colors"
+              className="inline-flex items-center justify-center gap-2 px-5 py-2.5 text-xs font-semibold rounded-xl bg-[#0077b5] hover:bg-[#005e93] text-white transition-all shadow-lg hover:scale-105"
             >
-              Connect on LinkedIn
+              <svg className="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>View Post on LinkedIn ↗</span>
             </a>
           </div>
 
-          <div className="p-4 rounded-xl bg-[#141836] border border-white/10 text-xs text-neutral-300 leading-relaxed font-mono">
-            <p className="font-semibold text-white mb-1">🔗 Original LinkedIn Post Discussion:</p>
-            <p className="italic">"{post.title}"</p>
+          <div className="p-4 rounded-xl bg-[#141836] border border-white/10 text-xs text-neutral-300 leading-relaxed font-sans relative z-10">
+            <p className="font-medium text-white mb-1">🔗 Original LinkedIn Post & Community Discussion:</p>
+            <p className="text-neutral-400 italic">"{post.title}"</p>
+            <p className="text-[11px] text-sky-400 mt-2 font-mono">{post.linkedinUrl}</p>
           </div>
         </div>
       )}

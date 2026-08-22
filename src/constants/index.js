@@ -255,7 +255,7 @@ export const blogPosts = [
     featured: true,
     githubUrl: "https://github.com/NVIDIA-NeMo/labs-OO-Agents",
     paperUrl: "https://arxiv.org/abs/2607.20709",
-    linkedinUrl: "https://www.linkedin.com/in/moksh-k-6ab504231/",
+    linkedinUrl: "https://lnkd.in/p/gWcxzNgE",
     content: `
       ## The Concept: Object-Oriented Agentic Abstractions
 
