@@ -42,7 +42,7 @@ const Hero = () => {
     },
     {
       name: "X",
-      href: "https://x.com/moksh008",
+      href: "https://x.com/Moksh272",
       icon: (
         <svg className="w-5 h-5 fill-current text-neutral-300" viewBox="0 0 24 24">
           <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
@@ -51,7 +51,7 @@ const Hero = () => {
     },
     {
       name: "LeetCode",
-      href: "https://leetcode.com/u/moksh008/",
+      href: "https://leetcode.com/u/moksh72/",
       icon: (
         <svg className="w-5 h-5 fill-current text-amber-400" viewBox="0 0 24 24">
           <path d="M16.102 17.93l-2.697 2.607c-.466.467-1.111.662-1.823.662s-1.357-.195-1.824-.662l-4.332-4.363c-.467-.467-.702-1.15-.702-1.863s.235-1.357.702-1.824l4.319-4.38c.467-.467 1.125-.645 1.837-.645s1.357.178 1.823.645l2.697 2.607c.502.5.502 1.31 0 1.81-.501.5-1.31.5-1.812 0l-2.709-2.617c-.126-.126-.374-.216-.541-.216s-.415.09-.54.216l-4.32 4.38c-.125.126-.216.373-.216.54 0 .168.091.415.216.541l4.333 4.363c.125.126.373.216.54.216.168 0 .415-.09.541-.216l2.709-2.617c.502-.5 1.311-.5 1.812 0 .502.501.502 1.31 0 1.81zm5.228-6.19c-.502-.501-1.311-.501-1.812 0l-9.697 9.697c-.502.502-.502 1.31 0 1.812.501.502 1.31.502 1.812 0l9.697-9.697c.502-.502.502-1.31 0-1.812z"/>
@@ -60,7 +60,7 @@ const Hero = () => {
     },
     {
       name: "Codeforces",
-      href: "https://codeforces.com/profile/moksh008",
+      href: "https://codeforces.com/profile/mokshkulshrestha",
       icon: (
         <svg className="w-5 h-5 fill-current text-sky-500" viewBox="0 0 24 24">
           <path d="M4.5 7.5A1.5 1.5 0 0 1 6 9v10.5A1.5 1.5 0 0 1 4.5 21h-3A1.5 1.5 0 0 1 0 19.5V9a1.5 1.5 0 0 1 1.5-1.5h3zm7.5-4.5A1.5 1.5 0 0 1 13.5 4.5v15a1.5 1.5 0 0 1-1.5 1.5h-3A1.5 1.5 0 0 1 7.5 19.5v-15A1.5 1.5 0 0 1 9 3h3zm7.5 9a1.5 1.5 0 0 1 1.5 1.5v6a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-6a1.5 1.5 0 0 1 1.5-1.5h3z"/>
@@ -69,7 +69,7 @@ const Hero = () => {
     },
     {
       name: "Hugging Face",
-      href: "https://huggingface.co/moksh008",
+      href: "https://huggingface.co/Moksh72",
       icon: (
         <span className="text-base">🤗</span>
       ),
