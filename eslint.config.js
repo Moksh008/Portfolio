@@ -29,6 +29,11 @@ export default [
       ...react.configs['jsx-runtime'].rules,
       ...reactHooks.configs.recommended.rules,
       'react/jsx-no-target-blank': 'off',
+      // Project doesn't use PropTypes/TypeScript for runtime validation.
+      'react/prop-types': 'off',
+      // react-three-fiber elements (mesh props like `geometry`/`skeleton`/`dispose`)
+      // aren't real DOM attributes, so this rule only produces false positives here.
+      'react/no-unknown-property': 'off',
       'react-refresh/only-export-components': [
         'warn',
         { allowConstantExport: true },

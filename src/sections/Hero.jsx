@@ -10,6 +10,7 @@ import { Link } from "react-router-dom";
 
 const Hero = () => {
   const isMobile = useMediaQuery({ maxWidth: 853 });
+  const reduceMotion = useMediaQuery({ query: "(prefers-reduced-motion: reduce)" });
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
 
@@ -85,6 +86,7 @@ const Hero = () => {
           className="absolute inset-0"
           style={{ width: "100vw", height: "100vh", marginLeft: "calc(-50vw + 50%)" }}
         >
+          {!reduceMotion && (
           <Canvas camera={{ position: [0, 1, 3] }}>
             <Suspense fallback={<Loader />}>
               <Float>
@@ -96,6 +98,7 @@ const Hero = () => {
               <Rig />
             </Suspense>
           </Canvas>
+          )}
         </figure>
       </div>
 
@@ -116,7 +119,7 @@ const Hero = () => {
                 {/* Right: Name, Subtitle, Resume/Email buttons, and Social Logos */}
                 <div className="flex flex-col items-center sm:items-start space-y-2.5">
                   <h1 className="font-serif text-3xl md:text-5xl font-medium leading-tight tracking-tight shadow-lg">
-                    Hi, I'm Moksh
+                    Hi, I&apos;m Moksh
                   </h1>
                   <p className="text-white/60 text-sm md:text-base">
                     AI/ML Developer · creative technologist

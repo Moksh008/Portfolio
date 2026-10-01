@@ -15,11 +15,11 @@ const About = () => {
         {/* Grid 1 */}
         <div className="flex items-end grid-default-color grid-1">
           <img
-            src="assets/coding-pov.png"
+            src="assets/coding-pov.webp"
             className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           />
           <div className="z-10">
-            <p className="headtext">Hi, I'm Moksh Kulshrestha</p>
+            <p className="headtext">Hi, I&apos;m Moksh Kulshrestha</p>
             <p className="subtext">
               AI/ML Engineer with 1+ years experience building ML, Deep Learning, NLP & GenAI systems. 🏆 1st Place GenAI Hackathon IIT Bhubaneswar | B.E. CS (AI & SE) @ Chitkara Univ (CGPA 9.11/10).
             </p>

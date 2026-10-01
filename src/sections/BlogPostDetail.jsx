@@ -1,4 +1,3 @@
-import React from "react";
 import { useParams, Link } from "react-router-dom";
 import { blogPosts } from "../constants";
 
@@ -260,7 +259,7 @@ const BlogPostDetail = () => {
 
           <div className="p-4 rounded-xl bg-[#141836] border border-white/10 text-xs text-neutral-300 leading-relaxed font-sans relative z-10">
             <p className="font-medium text-white mb-1">🔗 Original LinkedIn Post & Community Discussion:</p>
-            <p className="text-neutral-400 italic">"{post.title}"</p>
+            <p className="text-neutral-400 italic">&ldquo;{post.title}&rdquo;</p>
             <p className="text-[11px] text-sky-400 mt-2 font-mono">{post.linkedinUrl}</p>
           </div>
         </div>

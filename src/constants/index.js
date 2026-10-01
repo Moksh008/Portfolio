@@ -11,7 +11,7 @@ export const myProjects = [
     ],
     href: "https://github.com/moksh008",
     logo: "",
-    image: "/assets/projects/AI.png",
+    image: "/assets/projects/AI.webp",
     tags: [
       { id: 1, name: "Python", path: "/assets/logos/django.png" },
       { id: 2, name: "FastAPI", path: "/assets/logos/react.png" },
@@ -31,7 +31,7 @@ export const myProjects = [
     ],
     href: "https://github.com/moksh008",
     logo: "",
-    image: "/assets/projects/churn.png",
+    image: "/assets/projects/churn.webp",
     tags: [
       { id: 1, name: "Python", path: "/assets/logos/django.png" },
       { id: 2, name: "AI Agents", path: "/assets/logos/react.png" },
@@ -51,7 +51,7 @@ export const myProjects = [
     ],
     href: "https://github.com/moksh008",
     logo: "",
-    image: "/assets/projects/Screenshot 2025-07-03 231005.png",
+    image: "/assets/projects/project-screenshot.webp",
     tags: [
       { id: 1, name: "Generative AI", path: "/assets/logos/react.svg" },
       { id: 2, name: "PyTorch", path: "/assets/logos/django.png" },
@@ -71,7 +71,7 @@ export const myProjects = [
     ],
     href: "https://ai-mock-interview-henna.vercel.app/",
     logo: "",
-    image: "/assets/projects/AI.png",
+    image: "/assets/projects/AI.webp",
     tags: [
       { id: 1, name: "Python", path: "/assets/logos/django.png" },
       { id: 2, name: "LLMs", path: "/assets/logos/react.png" },
@@ -83,11 +83,6 @@ export const myProjects = [
 
 export const mySocials = [
   {
-    name: "WhatsApp",
-    href: "",
-    icon: "/assets/socials/whatsApp.svg",
-  },
-  {
     name: "Linkedin",
     href: "https://www.linkedin.com/in/moksh-k-6ab504231/",
     icon: "/assets/socials/linkedIn.svg",
@@ -95,58 +90,7 @@ export const mySocials = [
   {
     name: "GitHub",
     href: "https://github.com/moksh008",
-    icon: "/assets/socials/instagram.svg",
-  },
-];
-
-export const reviews = [
-  {
-    name: "Jack",
-    username: "@jack",
-    body: "I've never seen anything like this before. It's amazing. I love it.",
-    img: "https://robohash.org/jack",
-  },
-  {
-    name: "Jill",
-    username: "@jill",
-    body: "I don't know what to say. I'm speechless. This is amazing.",
-    img: "https://robohash.org/jill",
-  },
-  {
-    name: "John",
-    username: "@john",
-    body: "I'm at a loss for words. This is amazing. I love it.",
-    img: "https://robohash.org/john",
-  },
-  {
-    name: "Alice",
-    username: "@alice",
-    body: "This is hands down the best thing I've experienced. Highly recommend!",
-    img: "https://robohash.org/alice",
-  },
-  {
-    name: "Bob",
-    username: "@bob",
-    body: "Incredible work! The attention to detail is phenomenal.",
-    img: "https://robohash.org/bob",
-  },
-  {
-    name: "Charlie",
-    username: "@charlie",
-    body: "This exceeded all my expectations. Absolutely stunning!",
-    img: "https://robohash.org/charlie",
-  },
-  {
-    name: "Dave",
-    username: "@dave",
-    body: "Simply breathtaking. The best decision I've made in a while.",
-    img: "https://robohash.org/dave",
-  },
-  {
-    name: "Eve",
-    username: "@eve",
-    body: "So glad I found this. It has changed the game for me.",
-    img: "https://robohash.org/eve",
+    icon: "/assets/logos/github.svg",
   },
 ];
 
@@ -246,7 +190,7 @@ export const blogPosts = [
     id: "nvidia-object-oriented-agents",
     title: "What if building AI agents could feel more like writing normal Python? 🤯",
     description: "An architectural deep-dive into NVIDIA's Object-Oriented Agents (NOOA) framework — combining OOP abstractions with AI-native behavior.",
-    image: "/assets/projects/nooa.png",
+    image: "/assets/projects/nooa.webp",
     date: "Aug 2026",
     readTime: "5 min read",
     category: "AI & ML",
@@ -316,7 +260,7 @@ export const blogPosts = [
     id: "sentinel-ai-graphrag-digital-twin",
     title: "SentinelAI: Neo4j GraphRAG Cyber Defense & Autonomous Digital Twin",
     description: "Designing a real-time GraphRAG threat detection system that models multi-agent MITRE ATT&CK kill-chains across enterprise networks.",
-    image: "/assets/projects/AI.png",
+    image: "/assets/projects/AI.webp",
     date: "Jul 2026",
     readTime: "7 min read",
     category: "AI & ML",
@@ -339,7 +283,7 @@ export const blogPosts = [
     id: "decentralized-real-estate-web3",
     title: "Decentralized Real Estate: Merging Web3 & Smart Contracts",
     description: "How blockchain technology and smart contracts are transforming property rentals, fractional ownership, and automated rental intelligence platforms.",
-    image: "/assets/projects/opulrent.png",
+    image: "/assets/projects/opulrent.webp",
     date: "Jul 2026",
     readTime: "5 min read",
     category: "Web3",
@@ -362,7 +306,7 @@ export const blogPosts = [
     id: "optimizing-machine-learning-edge-models",
     title: "Optimizing Machine Learning Models for Real-Time Edge Deployment",
     description: "Key strategies for quantizing, pruning, and deploying computer vision and predictive ML models for high-throughput, low-latency applications.",
-    image: "/assets/projects/churn.png",
+    image: "/assets/projects/churn.webp",
     date: "Jun 2026",
     readTime: "6 min read",
     category: "Machine Learning",
@@ -383,7 +327,7 @@ export const blogPosts = [
     id: "dermora-ai-multimodal-health-assistant",
     title: "Dermora.AI: Real-Time Multimodal Health Assistance with Sub-2s Latency",
     description: "Architecting a production-ready conversational AI assistant using Deepgram speech recognition, WebSocket streaming, and PyTorch multimodal vision.",
-    image: "/assets/projects/Screenshot 2025-07-03 231005.png",
+    image: "/assets/projects/project-screenshot.webp",
     date: "May 2026",
     readTime: "6 min read",
     category: "AI & ML",

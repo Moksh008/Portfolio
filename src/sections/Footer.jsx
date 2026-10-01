@@ -15,7 +15,7 @@ const Footer = () => {
           </a>
         ))}
       </div>
-      <p>© 2025 Moksh. All rights reserved.</p>
+      <p>© {new Date().getFullYear()} Moksh. All rights reserved.</p>
     </section>
   );
 };
