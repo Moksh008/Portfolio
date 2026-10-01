@@ -1,5 +1,65 @@
 export const myProjects = [
   {
+    id: 5,
+    title: "Research2Build — Evidence-Grounded Research Planner",
+    description:
+      "A research analysis and project planning platform that discovers papers, grounds every claim in retrieved evidence, and turns findings into feasible project plans.",
+    subDescription: [
+      "Built a FastAPI backend with a multi-agent pipeline (analyzer, cross-paper synthesizer, feasibility, QA and deliverables agents) for evidence-grounded research analysis.",
+      "Implemented paper discovery over OpenAlex and CORE with semantic retrieval backed by ChromaDB and Azure AI Search vector stores.",
+      "Generated paper comparisons, limitations, opportunities and project proposals, developed in a 5-member team on a shared-contract monorepo with Docker deployment.",
+    ],
+    href: "https://github.com/Moksh008/Research2Build",
+    logo: "",
+    image: "/assets/projects/research2build.webp",
+    tags: [
+      { id: 1, name: "Python", path: "/assets/logos/django.png" },
+      { id: 2, name: "FastAPI", path: "/assets/logos/react.png" },
+      { id: 3, name: "RAG", path: "/assets/logos/azure.svg" },
+      { id: 4, name: "Multi-Agent", path: "/assets/logos/git.svg" },
+    ],
+  },
+  {
+    id: 6,
+    title: "SmartHire — AI-Powered ATS Resume Scanner",
+    description:
+      "An AI recruitment platform with a recruiter dashboard that parses and ranks resumes by ATS score, and a proctored AI interview suite for candidates.",
+    subDescription: [
+      "Scores resumes against job descriptions using TF-IDF and cosine similarity combined with skill matching (70% similarity + 30% skill match), with matching and missing skills per candidate.",
+      "Built a bulk-upload recruiter leaderboard and a candidate mode that returns an ATS score with improvement hints.",
+      "Added a voice-enabled AI interview, camera proctoring with MediaPipe and YOLOv8, and a Dockerized code sandbox, powered by local Ollama agents. React + TypeScript frontend, FastAPI backend.",
+    ],
+    href: "https://smart-hire-8ysf.vercel.app/",
+    logo: "",
+    image: "/assets/projects/smarthire.webp",
+    tags: [
+      { id: 1, name: "TypeScript", path: "/assets/logos/javascript.svg" },
+      { id: 2, name: "React", path: "/assets/logos/react.svg" },
+      { id: 3, name: "Tailwind CSS", path: "/assets/logos/tailwindcss.svg" },
+      { id: 4, name: "SQLite", path: "/assets/logos/sqlite.svg" },
+    ],
+  },
+  {
+    id: 7,
+    title: "Clintel AI — Pharma Competitive Intelligence",
+    description:
+      "A competitive intelligence dashboard for pharma teams that surfaces market signals and turns them into AI-generated marketing briefs.",
+    subDescription: [
+      "Built a React landing experience with an interactive Three.js globe, a live market monitor and an intelligence-engine walkthrough.",
+      "Designed strategic-brief views that translate competitor and regulatory signals into recommended actions.",
+      "Implemented separate admin and user dashboards with protected routes and smooth-scroll animations.",
+    ],
+    href: "https://github.com/Moksh008/Clintel_AI",
+    logo: "",
+    image: "/assets/projects/clintel-ai.webp",
+    tags: [
+      { id: 1, name: "React", path: "/assets/logos/react.svg" },
+      { id: 2, name: "Three.js", path: "/assets/logos/threejs.svg" },
+      { id: 3, name: "Vite", path: "/assets/logos/vitejs.svg" },
+      { id: 4, name: "JavaScript", path: "/assets/logos/javascript.svg" },
+    ],
+  },
+  {
     id: 1,
     title: "SentinelAI — Cyber Defense Digital Twin",
     description:
