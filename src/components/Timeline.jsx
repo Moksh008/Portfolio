@@ -1,5 +1,5 @@
 "use client";
-import { useScroll, useTransform, motion } from "framer-motion";
+import { useScroll, useTransform, motion } from "motion/react";
 import { useEffect, useRef, useState } from "react";
 
 export const Timeline = ({ data }) => {
@@ -25,7 +25,7 @@ export const Timeline = ({ data }) => {
 
   return (
     <div className="c-space section-spacing" ref={containerRef}>
-      <h2 className="text-heading">My Experience</h2>
+      <h1 className="text-heading">My Experience</h1>
       <div ref={ref} className="relative pb-20">
         {data.map((item, index) => (
           <div

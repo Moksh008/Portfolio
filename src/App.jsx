@@ -3,7 +3,7 @@ import { Routes, Route, useLocation } from "react-router-dom";
 
 import Footer from "./sections/Footer";
 import PageLayout from "./components/PageLayout";
-import { blogPosts } from "./constants";
+import { SITE_URL, getMeta, getPost, getUrl } from "./constants/seo";
 
 // Route-level code splitting keeps the heavy 3D / globe bundles off the initial load
 const Hero = lazy(() => import("./sections/Hero"));
@@ -15,58 +15,51 @@ const Contact = lazy(() => import("./sections/Contact"));
 const Blogs = lazy(() => import("./sections/Blogs"));
 const BlogPostDetail = lazy(() => import("./sections/BlogPostDetail"));
 
-const SITE_NAME = "Moksh K.";
-
-const PAGE_META = {
-  "/": {
-    title: "Moksh K. — AI/ML Engineer & Full-Stack Developer",
-    description:
-      "Moksh Kulshrestha — AI/ML engineer and full-stack developer building agentic AI systems, GraphRAG pipelines, and production web apps.",
-  },
-  "/about": {
-    title: `About | ${SITE_NAME}`,
-    description: "About Moksh Kulshrestha — background, skills and interests in AI/ML and full-stack development.",
-  },
-  "/projects": {
-    title: `Projects | ${SITE_NAME}`,
-    description: "Projects by Moksh Kulshrestha: agentic AI, GraphRAG, generative AI and full-stack applications.",
-  },
-  "/experiences": {
-    title: `Experience | ${SITE_NAME}`,
-    description: "Work experience, hackathon wins and achievements of Moksh Kulshrestha.",
-  },
-  "/certificates": {
-    title: `Certificates | ${SITE_NAME}`,
-    description: "Certifications and courses completed by Moksh Kulshrestha.",
-  },
-  "/blogs": {
-    title: `Blogs | ${SITE_NAME}`,
-    description: "Articles on agentic AI, GraphRAG, Web3 and machine learning by Moksh Kulshrestha.",
-  },
-  "/contact": {
-    title: `Contact | ${SITE_NAME}`,
-    description: "Get in touch with Moksh Kulshrestha.",
-  },
-};
-
 // Updates <title> and meta description on every route change
 const PageMeta = () => {
   const { pathname } = useLocation();
 
   useEffect(() => {
-    const blogMatch = pathname.match(/^\/blogs\/(.+)$/);
-    const post = blogMatch && blogPosts.find((p) => p.id === blogMatch[1]);
-    const meta = post
-      ? {
-          title: `${post.title} | ${SITE_NAME}`,
-          description: post.description || PAGE_META["/blogs"].description,
-        }
-      : PAGE_META[pathname.replace(/\/$/, "") || "/"] || PAGE_META["/"];
+    const post = getPost(pathname);
+    const meta = getMeta(pathname);
+    const url = getUrl(pathname);
+    const setMeta = (selector, attr, value) =>
+      document.querySelector(selector)?.setAttribute(attr, value);
 
     document.title = meta.title;
-    document
-      .querySelector('meta[name="description"]')
-      ?.setAttribute("content", meta.description);
+    setMeta('meta[name="description"]', "content", meta.description);
+    setMeta('link[rel="canonical"]', "href", url);
+    setMeta('meta[property="og:url"]', "content", url);
+    setMeta('meta[property="og:title"]', "content", meta.title);
+    setMeta('meta[property="og:description"]', "content", meta.description);
+    setMeta('meta[name="twitter:url"]', "content", url);
+    setMeta('meta[name="twitter:title"]', "content", meta.title);
+    setMeta('meta[name="twitter:description"]', "content", meta.description);
+    if (post?.image) {
+      const img = `${SITE_URL}${post.image}`;
+      setMeta('meta[property="og:image"]', "content", img);
+      setMeta('meta[name="twitter:image"]', "content", img);
+    }
+
+    // Per-article structured data
+    const LD_ID = "article-ld";
+    document.getElementById(LD_ID)?.remove();
+    if (post) {
+      const ld = document.createElement("script");
+      ld.id = LD_ID;
+      ld.type = "application/ld+json";
+      ld.textContent = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        headline: post.title,
+        description: post.description,
+        image: post.image ? `${SITE_URL}${post.image}` : undefined,
+        author: { "@type": "Person", name: post.author || "Moksh Kulshrestha", url: `${SITE_URL}/` },
+        mainEntityOfPage: url,
+        keywords: post.tags?.join(", "),
+      });
+      document.head.appendChild(ld);
+    }
   }, [pathname]);
 
   return null;
