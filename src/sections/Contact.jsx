@@ -70,8 +70,8 @@ const Contact = () => {
         <div className="flex flex-col items-start w-full gap-5 mb-10">
           <h1 className="text-heading">Let&apos;s Talk</h1>
           <p className="font-normal text-neutral-400">
-            Whether you&apos;re looking to build a new website, improve your existing
-            platform, or bring a unique project to life, I&apos;m here to help
+            Hiring for an AI/ML role, planning a hackathon team, or want to build
+            something intelligent together? Drop a message and I&apos;ll get back to you.
           </p>
         </div>
         <form className="w-full" onSubmit={handleSubmit}>

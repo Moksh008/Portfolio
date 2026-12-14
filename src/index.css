@@ -144,8 +144,40 @@ body {
   }
   to {
     opacity: 1;
-    transform: translateY(0);
+    /* `none` (not translateY(0)) so the finished animation doesn't leave a
+       transform behind that traps position:fixed descendants */
+    transform: none;
   }
+}
+
+/* Pipeline diagram: a pulse that travels along each connector */
+@keyframes pipePulse {
+  0% { transform: translateX(-100%); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateX(400%); opacity: 0; }
+}
+@keyframes pipePulseY {
+  0% { transform: translateY(-100%); opacity: 0; }
+  15% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translateY(400%); opacity: 0; }
+}
+
+/* Home background: slow drift so the still snapshot feels alive */
+@keyframes heroDrift {
+  0%, 100% { transform: scale(1.04) translate3d(0, 0, 0); }
+  50% { transform: scale(1.08) translate3d(-1%, -1.5%, 0); }
+}
+
+/* Horizontal chip rows that scroll without a visible scrollbar */
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }
+
+/* Soft breathing glow used on the 3D workspace call-to-action */
+@keyframes atlasGlow {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
 }
 
 

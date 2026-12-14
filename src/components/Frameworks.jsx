@@ -10,7 +10,7 @@ export function Frameworks() {
     "dotnet",
     "dotnetcore",
     "git",
-    "html5",
+    "html",
     "javascript",
     "microsoft",
     "react",

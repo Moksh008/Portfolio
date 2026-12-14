@@ -1,16 +1,14 @@
-import { Canvas, useFrame } from "@react-three/fiber";
-import ParallaxBackground from "../components/parallaxBackground";
-import { Astronaut } from "../components/Astronaut";
-import { Float } from "@react-three/drei";
-import { useMediaQuery } from "react-responsive";
-import { easing } from "maath";
-import { Suspense, useState } from "react";
-import Loader from "../components/Loader";
+import { useState } from "react";
 import { Link } from "react-router-dom";
+import { openCommandPalette } from "../components/CommandPalette";
+
+const HIGHLIGHTS = [
+  { value: "Top 8", label: "nationally at RAKSHAM", sub: "IIT Delhi × Amazon × I4C" },
+  { value: "1", label: "Indian patent published", sub: "AI agent guardrails" },
+  { value: "1st", label: "GenAI Hackathon", sub: "IIT Bhubaneswar, 125+ teams" },
+];
 
 const Hero = () => {
-  const isMobile = useMediaQuery({ maxWidth: 853 });
-  const reduceMotion = useMediaQuery({ query: "(prefers-reduced-motion: reduce)" });
   const [isResumeOpen, setIsResumeOpen] = useState(false);
   const [copiedEmail, setCopiedEmail] = useState(false);
 
@@ -79,27 +77,19 @@ const Hero = () => {
 
   return (
     <section className="relative min-h-screen overflow-hidden w-full" id="home">
-      {/* Blurred Background Layer (Astronaut + Mountains) */}
-      <div className="absolute inset-0 z-0 blur-md opacity-60">
-        <ParallaxBackground />
-        <figure
-          className="absolute inset-0"
-          style={{ width: "100vw", height: "100vh", marginLeft: "calc(-50vw + 50%)" }}
-        >
-          {!reduceMotion && (
-          <Canvas camera={{ position: [0, 1, 3] }}>
-            <Suspense fallback={<Loader />}>
-              <Float>
-                <Astronaut
-                  scale={isMobile ? 0.15 : 0.3}
-                  position={isMobile ? [0, -1.5, 0] : [0, -1.5, 0]}
-                />
-              </Float>
-              <Rig />
-            </Suspense>
-          </Canvas>
-          )}
-        </figure>
+      {/* Background: a pre-rendered snapshot of the blurred astronaut scene.
+          Looks the same as the old live 3D render, but ~20 KB instead of ~4 MB. */}
+      <div className="absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 640px)" srcSet="/assets/hero-bg-mobile.webp" />
+          <img
+            src="/assets/hero-bg-desktop.webp"
+            alt=""
+            fetchPriority="high"
+            className="object-cover w-full h-full"
+            style={{ animation: "heroDrift 24s ease-in-out infinite" }}
+          />
+        </picture>
       </div>
 
       {/* Foreground Minimalist Content */}
@@ -111,7 +101,7 @@ const Hero = () => {
               <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 pt-1">
                 {/* Left: Profile Picture */}
                 <img
-                  src="/assets/image.png"
+                  src="/assets/profile-256.webp"
                   alt="Moksh Kulshrestha"
                   className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full object-cover object-top border-2 border-white/20 shadow-xl flex-shrink-0"
                 />
@@ -122,7 +112,7 @@ const Hero = () => {
                     Hi, I&apos;m Moksh
                   </h1>
                   <p className="text-white/60 text-sm md:text-base">
-                    AI/ML Developer · creative technologist
+                    AI/ML Engineer · agentic AI &amp; on-device ML
                   </p>
 
                   {/* Resume and Email Action Buttons */}
@@ -182,28 +172,83 @@ const Hero = () => {
             <div className="md:pt-6 md:border-l md:border-white/10 md:pl-8">
               <p className="text-white/50 text-xs lowercase mb-3">currently exploring</p>
               <div className="space-y-1">
-                <p className="text-white/70 text-sm lowercase">generative ai</p>
-                <p className="text-white/70 text-sm lowercase">web3 & decentralized tech</p>
+                <p className="text-white/70 text-sm lowercase">multi-agent systems</p>
+                <p className="text-white/70 text-sm lowercase">on-device llms</p>
+                <p className="text-white/70 text-sm lowercase">graphrag</p>
               </div>
             </div>
           </div>
 
           <section className="max-w-3xl pt-4">
-            <p className="text-base text-justify leading-relaxed opacity-90">
+            <p className="text-base leading-relaxed opacity-90 text-pretty">
               AI/ML Engineer with 1+ years experience building production Machine Learning, Deep Learning, NLP, and Generative AI systems. Shipping agentic AI & GraphRAG pipelines processing 10,000+ records daily.
             </p>
           </section>
 
+          {/* Headline achievements */}
+          
+
+          {/* Featured work highlight — gets the strongest project in front of visitors immediately */}
+          <Link
+            to="/projects"
+            className="group flex items-center gap-4 max-w-3xl p-3 pr-5 rounded-xl border border-amber-300/25 bg-[#0e1230]/80 backdrop-blur hover:border-amber-300/50 hover:bg-[#141836]/90 transition-colors"
+            style={{ animation: "fadeSlideIn 0.4s ease both" }}
+          >
+            <img
+              src="/assets/projects/satark.webp"
+              alt=""
+              className="hidden object-cover w-24 h-16 rounded-lg sm:block shrink-0 border border-white/10"
+            />
+            <div className="flex-1 min-w-0">
+              <p className="text-xs font-semibold text-amber-300">🏆 Top 8 nationally · RAKSHAM (IIT Delhi × Amazon)</p>
+              <p className="mt-0.5 text-sm font-medium text-white/90">
+                Satark: an on-device AI shield that stops UPI scams before you pay
+              </p>
+            </div>
+            <span className="text-sm text-white/50 group-hover:text-white whitespace-nowrap transition-colors">
+              See work →
+            </span>
+          </Link>
+
+          {/* 3D workspace call-to-action */}
+          <div className="flex flex-wrap items-center gap-3">
+            <Link
+              to="/workspace"
+              className="group relative inline-flex items-center gap-3 px-5 py-3 rounded-xl border border-aqua/40 bg-[#06121f]/80 backdrop-blur hover:border-aqua/80 transition-colors overflow-hidden"
+            >
+              <span
+                className="absolute inset-0 pointer-events-none bg-[radial-gradient(circle_at_20%_50%,rgba(51,194,204,0.25),transparent_60%)]"
+                style={{ animation: "atlasGlow 3s ease-in-out infinite" }}
+              />
+              <span className="relative flex size-2.5">
+                <span className="absolute inline-flex w-full h-full rounded-full bg-aqua animate-ping opacity-60" />
+                <span className="relative inline-flex rounded-full size-2.5 bg-aqua" />
+              </span>
+              <span className="relative">
+                <span className="block text-sm font-semibold">Step into my 3D workspace</span>
+                <span className="block text-xs text-white/55">Click the monitor, trophies, whiteboard and more</span>
+              </span>
+              <span className="relative text-white/50 group-hover:text-white group-hover:translate-x-0.5 transition-transform">→</span>
+            </Link>
+            <button
+              onClick={openCommandPalette}
+              className="hidden sm:inline-flex items-center gap-2 px-3 py-2 text-xs rounded-lg border border-white/15 text-white/55 hover:text-white cursor-pointer bg-black/20"
+            >
+              Search everything <kbd className="px-1.5 py-0.5 rounded bg-white/10">Ctrl K</kbd>
+            </button>
+          </div>
+
           <div className="relative pt-4">
             <section className="pt-2">
-              <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2">
+              <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap">
                 {[
                   { label: "about", to: "/about", delay: "0s" },
                   { label: "projects", to: "/projects", delay: "0.08s" },
                   { label: "experiences", to: "/experiences", delay: "0.16s" },
-                  { label: "certificates", to: "/certificates", delay: "0.24s" },
-                  { label: "blogs", to: "/blogs", delay: "0.32s" },
-                  { label: "contact", to: "/contact", delay: "0.40s" },
+                  { label: "achievements", to: "/certificates", delay: "0.24s" },
+                  { label: "gallery", to: "/gallery", delay: "0.32s" },
+                  { label: "blogs", to: "/blogs", delay: "0.40s" },
+                  { label: "contact", to: "/contact", delay: "0.48s" },
                 ].map((item, index) => (
                   <Link
                     key={index}
@@ -216,7 +261,7 @@ const Hero = () => {
                     }}
                   >
                     {item.label}
-                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-white/40 group-hover:text-white/80 group-hover:-rotate-45 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="shrink-0 text-white/40 group-hover:text-white/80 group-hover:-rotate-45 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-200">
                       <path d="M5 12h14"></path>
                       <path d="m12 5 7 7-7 7"></path>
                     </svg>
@@ -282,15 +327,5 @@ const Hero = () => {
   );
 };
 
-function Rig() {
-  return useFrame((state, delta) => {
-    easing.damp3(
-      state.camera.position,
-      [state.mouse.x / 10, 1 + state.mouse.y / 10, 3],
-      0.5,
-      delta
-    );
-  });
-}
 
 export default Hero;

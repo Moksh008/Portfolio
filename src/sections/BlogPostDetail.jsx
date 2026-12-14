@@ -231,7 +231,7 @@ const BlogPostDetail = () => {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 relative z-10">
             <div className="flex items-center gap-3">
               <img
-                src="/assets/image.png"
+                src="/assets/profile-256.webp"
                 alt="Moksh Kulshrestha"
                 className="w-12 h-12 rounded-full object-cover border-2 border-white/20 shadow-md"
               />
@@ -269,7 +269,7 @@ const BlogPostDetail = () => {
       <div className="pt-10 border-t border-white/15 flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="flex items-center gap-4">
           <img
-            src="/assets/image.png"
+            src="/assets/profile-256.webp"
             alt="Moksh Kulshrestha"
             className="w-14 h-14 rounded-full object-cover object-top border-2 border-white/20"
           />

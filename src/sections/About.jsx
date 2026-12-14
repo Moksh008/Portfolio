@@ -22,7 +22,7 @@ const About = () => {
           <div className="z-10">
             <p className="headtext">Hi, I&apos;m Moksh Kulshrestha</p>
             <p className="subtext">
-              AI/ML Engineer with 1+ years experience building ML, Deep Learning, NLP & GenAI systems. 🏆 1st Place GenAI Hackathon IIT Bhubaneswar | B.E. CS (AI & SE) @ Chitkara Univ (CGPA 9.11/10).
+              AI/ML Engineer building agentic AI, RAG & on-device ML systems. 🏆 Top 8 at RAKSHAM (IIT Delhi x Amazon), invited to Amazon Smbhav 2026 | 1st Place GenAI Hackathon, IIT Bhubaneswar | B.E. CS (AI & SE) @ Chitkara Univ (CGPA 9.11/10).
             </p>
           </div>
           <div className="absolute inset-x-0 pointer-evets-none -bottom-4 h-1/2 sm:h-1/3 bg-gradient-to-t from-indigo" />
@@ -33,7 +33,11 @@ const About = () => {
             ref={grid2Container}
             className="flex items-center justify-center w-full h-full"
           >
-            <p className="flex items-end text-5xl text-gray-500">
+            {/* Decorative backdrop behind the draggable pills — kept faint so it doesn't read as broken text */}
+            <p
+              aria-hidden="true"
+              className="absolute text-5xl font-bold tracking-tight text-center pointer-events-none select-none text-white/[0.06]"
+            >
               AI & ML CRAFT
             </p>
             <Card
@@ -104,7 +108,7 @@ const About = () => {
           <div className="z-10 w-[50%]">
             <p className="headtext">Core Stack</p>
             <p className="subtext">
-              Specialized in PyTorch, TensorFlow, LangChain, Neo4j GraphRAG, Python, NestJS, Docker, Azure, and modern full-stack web architectures.
+              Specialized in PyTorch, LangChain, MCP & multi-agent systems, Neo4j GraphRAG, FastAPI, React, Docker, Azure, and modern full-stack web architectures.
             </p>
           </div>
           <div className="absolute inset-y-0 md:inset-y-9 w-full h-full start-[50%] md:scale-125">

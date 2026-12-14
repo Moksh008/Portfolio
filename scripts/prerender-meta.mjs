@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import { PAGE_META, SITE_URL, getMeta, getUrl } from "../src/constants/seo.js";
-import { blogPosts } from "../src/constants/index.js";
+import { blogPosts, myProjects } from "../src/constants/index.js";
 
 const dist = new URL("../dist/", import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1");
 const template = readFileSync(join(dist, "index.html"), "utf8");
@@ -36,6 +36,7 @@ const render = (pathname, image) => {
 const routes = [
   ...Object.keys(PAGE_META).filter((r) => r !== "/").map((r) => ({ path: r })),
   ...blogPosts.map((p) => ({ path: `/blogs/${p.id}`, image: p.image })),
+  ...myProjects.map((p) => ({ path: `/projects/${p.slug}`, image: p.image })),
 ];
 
 for (const { path, image } of routes) {
