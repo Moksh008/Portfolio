@@ -1,128 +1,226 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://mokshk.vercel.app/</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://mokshk.tech/</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>1.0</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/moksh-kulshrestha.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/about</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.8</priority>
+    <loc>https://mokshk.tech/about</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/moksh-kulshrestha.jpg</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.8</priority>
+    <loc>https://mokshk.tech/projects</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/experiences</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/certificates</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/gallery</loc>
-    <lastmod>2026-12-13</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/blogs</loc>
-    <lastmod>2026-10-01</lastmod>
+    <loc>https://mokshk.tech/experiences</loc>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/contact</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/blogs/nvidia-object-oriented-agents</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/blogs/sentinel-ai-graphrag-digital-twin</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/blogs/decentralized-real-estate-web3</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/blogs/optimizing-machine-learning-edge-models</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/blogs/dermora-ai-multimodal-health-assistant</loc>
-    <lastmod>2026-10-01</lastmod>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://mokshk.vercel.app/workspace</loc>
+    <loc>https://mokshk.tech/certificates</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/satark</loc>
+    <loc>https://mokshk.tech/gallery</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/patent-agent-guardrails.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/raksham-iitd-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/raksham-iitd-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/raksham-iitd-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/raksham-satark-team.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/raksham-iitd-cert.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/v2v-sharktank-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/v2v-sharktank-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/bharat-mandapam-saarthii-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/bharat-mandapam-saarthii-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/bharat-mandapam-saarthii-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/india-ai-summit-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/india-ai-summit-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/india-ai-summit-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/hackindia-leela-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/hackindia-leela-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/opulrent-copyright.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/iit-bbs-genai-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/iit-bbs-genai-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/iit-bbs-genai-3.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/ai-masterclass-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/hackindia-spark7-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/hackindia-spark7-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/hackforge-lt-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/technova-2025-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/technova-2025-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/gallery/campusleet-2024-1.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/satark.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/mcp-gateway.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/orca.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/sentinelai.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/research2build.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/saarthii.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/smarthire.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/opulrent.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/project-screenshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/clintel-ai.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/mini-mcp-gateway</loc>
+    <loc>https://mokshk.tech/blogs</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/orca-neer</loc>
+    <loc>https://mokshk.tech/workspace</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/research2build</loc>
+    <loc>https://mokshk.tech/contact</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/smarthire</loc>
+    <loc>https://mokshk.tech/blogs/satark-stopping-upi-scams-before-the-pin</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/satark.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/clintel-ai</loc>
+    <loc>https://mokshk.tech/blogs/mini-mcp-gateway-bm25-tool-discovery</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/mcp-gateway.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/sentinelai</loc>
+    <loc>https://mokshk.tech/blogs/orca-decision-basis-ai-copilot</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/orca.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/indopsyche-adapt</loc>
+    <loc>https://mokshk.tech/blogs/indopsyche-why-literal-translation-fails</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/indopsyche.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/saarthii</loc>
+    <loc>https://mokshk.tech/blogs/research2build-evidence-grounded-agents</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/research2build.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/dermora-ai</loc>
+    <loc>https://mokshk.tech/blogs/smarthire-70-30-resume-scoring</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/smarthire.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://mokshk.vercel.app/projects/ai-interviewer</loc>
+    <loc>https://mokshk.tech/blogs/saarthii-agentic-complaint-routing</loc>
     <lastmod>2026-12-14</lastmod>
-    <priority>0.6</priority>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/saarthii.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/blogs/nvidia-object-oriented-agents</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/nooa.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/blogs/sentinel-ai-graphrag-digital-twin</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/sentinelai.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/blogs/decentralized-real-estate-web3</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/opulrent.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/blogs/optimizing-machine-learning-edge-models</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/churn.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/blogs/dermora-ai-multimodal-health-assistant</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/project-screenshot.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/satark</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/satark.webp</image:loc></image:image>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/satark-demo-poster.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/mini-mcp-gateway</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/mcp-gateway.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/orca-neer</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/orca.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/research2build</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/research2build.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/smarthire</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/smarthire.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/clintel-ai</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/clintel-ai.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/sentinelai</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/sentinelai.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/indopsyche-adapt</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/indopsyche.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/saarthii</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/saarthii.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/dermora-ai</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/project-screenshot.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://mokshk.tech/projects/ai-interviewer</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://mokshk.tech/assets/projects/ai-interviewer.webp</image:loc></image:image>
   </url>
 </urlset>

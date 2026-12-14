@@ -79,7 +79,7 @@ const Lightbox = ({ items, index, setIndex, close }) => {
           className="flex flex-col items-center max-w-5xl"
           onClick={(e) => e.stopPropagation()}
         >
-          <img src={item.src} alt={item.title} className="max-h-[75vh] max-w-full w-auto rounded-xl shadow-2xl object-contain" />
+          <img src={item.src} alt={`${item.title} — Moksh Kulshrestha`} className="max-h-[75vh] max-w-full w-auto rounded-xl shadow-2xl object-contain" />
           <figcaption className="max-w-2xl mt-4 text-center">
             <p className="font-semibold">{item.title}</p>
             {item.caption && <p className="mt-1 text-sm text-neutral-400">{item.caption}</p>}
@@ -107,7 +107,7 @@ const Gallery = () => {
       <p className="mb-2 text-sm tracking-widest uppercase text-sand">Gallery</p>
       <h1 className="text-heading">Moments &amp; builds</h1>
       <p className="max-w-xl mt-3 subtext">
-        Hackathon finales, summits, and the things we built along the way.
+        Photos of me (Moksh Kulshrestha) at hackathon finales, summits, and the things we built along the way.
       </p>
 
       <div className="flex flex-wrap gap-2 mt-8" role="tablist" aria-label="Filter photos">
@@ -139,7 +139,7 @@ const Gallery = () => {
             >
               <img
                 src={item.src}
-                alt={item.title}
+                alt={`${item.title} — Moksh Kulshrestha`}
                 loading="lazy"
                 className="w-full h-auto transition-transform duration-500 group-hover:scale-105"
               />

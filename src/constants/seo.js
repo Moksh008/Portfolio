@@ -1,11 +1,11 @@
 import { blogPosts, myProjects } from "./index.js";
 
-export const SITE_NAME = "Moksh K.";
-export const SITE_URL = "https://mokshk.vercel.app";
+export const SITE_NAME = "Moksh Kulshrestha";
+export const SITE_URL = "https://mokshk.tech";
 
 export const PAGE_META = {
   "/": {
-    title: "Moksh K. — AI/ML Engineer & Full-Stack Developer",
+    title: "Moksh Kulshrestha — AI/ML Engineer",
     description:
       "Moksh Kulshrestha — AI/ML engineer and full-stack developer building agentic AI systems, GraphRAG pipelines, and production web apps.",
   },
@@ -26,12 +26,12 @@ export const PAGE_META = {
     description: "Achievements of Moksh Kulshrestha: Top 8 at RAKSHAM (IIT Delhi x Amazon x I4C), Amazon Smbhav 2026 invitee, 1st Place GenAI Hackathon at IIT Bhubaneswar, and more.",
   },
   "/gallery": {
-    title: `Gallery | ${SITE_NAME}`,
-    description: "Photos from hackathon finales, summits and project builds by Moksh Kulshrestha, including RAKSHAM at IIT Delhi and Amazon Smbhav 2026.",
+    title: `Photos of Moksh Kulshrestha — Hackathons, Summits & Events`,
+    description: "Photos of Moksh Kulshrestha at hackathon finales, summits and events: RAKSHAM at IIT Delhi, Bharat Mandapam, IIT Bhubaneswar, HackIndia and more.",
   },
   "/blogs": {
-    title: `Blogs | ${SITE_NAME}`,
-    description: "Articles on agentic AI, GraphRAG, Web3 and machine learning by Moksh Kulshrestha.",
+    title: `Blog | ${SITE_NAME}`,
+    description: "Build logs and deep dives by Moksh Kulshrestha: how Satark, the Mini MCP Gateway, ORCA and other AI projects were built, plus notes on agentic AI and GraphRAG.",
   },
   "/workspace": {
     title: `The Workspace | ${SITE_NAME}`,

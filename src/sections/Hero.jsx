@@ -101,7 +101,7 @@ const Hero = () => {
               <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6 pt-1">
                 {/* Left: Profile Picture */}
                 <img
-                  src="/assets/profile-256.webp"
+                  src="/assets/moksh-kulshrestha.webp"
                   alt="Moksh Kulshrestha"
                   className="w-24 h-24 sm:w-28 sm:h-28 md:w-32 md:h-32 rounded-full object-cover object-top border-2 border-white/20 shadow-xl flex-shrink-0"
                 />

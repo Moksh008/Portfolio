@@ -229,7 +229,7 @@ function PanelContent({ focus, data, monitorIndex, setMonitorIndex, boardIndex, 
       <>
         <Kicker>Photo frame · About</Kicker>
         <div className="flex items-center gap-3 mt-4">
-          <img src="/assets/profile-256.webp" alt="Moksh Kulshrestha" className="object-cover rounded-full size-12" />
+          <img src="/assets/moksh-kulshrestha.webp" alt="Moksh Kulshrestha" className="object-cover rounded-full size-12" />
           <div>
             <h2 className="text-lg font-semibold leading-tight">Moksh Kulshrestha</h2>
             <p className="text-xs text-white/50">AI/ML Engineer · agentic AI & on-device ML</p>
@@ -296,7 +296,7 @@ export default function Workspace() {
       posts: blogPosts,
       photoItems,
       photos: photoItems.map((g) => g.src),
-      profile: "/assets/profile-256.webp",
+      profile: "/assets/moksh-kulshrestha.webp",
     };
   }, []);
 

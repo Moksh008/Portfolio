@@ -20,6 +20,13 @@ const About = () => {
             className="absolute scale-[1.75] -right-[5rem] -top-[1rem] md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           />
           <div className="z-10">
+            <img
+              src="/assets/moksh-kulshrestha.jpg"
+              alt="Moksh Kulshrestha, AI/ML Engineer"
+              width="400"
+              height="400"
+              className="object-cover object-top mb-3 border-2 rounded-full shadow-lg size-16 md:size-20 border-white/20"
+            />
             <p className="headtext">Hi, I&apos;m Moksh Kulshrestha</p>
             <p className="subtext">
               AI/ML Engineer building agentic AI, RAG & on-device ML systems. 🏆 Top 8 at RAKSHAM (IIT Delhi x Amazon), invited to Amazon Smbhav 2026 | 1st Place GenAI Hackathon, IIT Bhubaneswar | B.E. CS (AI & SE) @ Chitkara Univ (CGPA 9.11/10).

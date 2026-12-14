@@ -1,3 +1,5 @@
+import { buildLogs } from "./buildLogs.js";
+
 export const myProjects = [
   {
     id: 8,
@@ -407,7 +409,7 @@ export const technicalSkills = {
   coreCs: ["Data Structures & Algorithms", "OOP", "DBMS", "Operating Systems", "Computer Networks"],
 };
 
-export const blogPosts = [
+const articles = [
   {
     id: "nvidia-object-oriented-agents",
     title: "What if building AI agents could feel more like writing normal Python? 🤯",
@@ -566,6 +568,9 @@ export const blogPosts = [
     `,
   },
 ];
+
+// Newest first: project build logs, then the original articles
+export const blogPosts = [...buildLogs, ...articles];
 
 
 
