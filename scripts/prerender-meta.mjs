@@ -17,6 +17,10 @@ const setAttr = (html, selectorRe, attr, value) =>
 // --- Structured data -------------------------------------------------------
 const abs = (p) => (p.startsWith("http") ? p : `${SITE_URL}${p}`);
 const PERSON = { "@id": `${SITE_URL}/#person` };
+// Full Person node: Google's image-metadata parser wants a typed Person/Organization
+// for `creator`, and a bare @id reference resolves to "Thing" on pages that don't
+// define the node.
+const PERSON_FULL = { ...PERSON, "@type": "Person", name: "Moksh Kulshrestha", url: `${SITE_URL}/` };
 const PHOTO = "/assets/moksh-kulshrestha.jpg";
 
 const imageObject = (src, name, caption) => ({
@@ -25,9 +29,11 @@ const imageObject = (src, name, caption) => ({
   url: abs(src),
   name,
   ...(caption && { caption }),
-  creator: PERSON,
+  creator: PERSON_FULL,
   creditText: "Moksh Kulshrestha",
   copyrightNotice: "© Moksh Kulshrestha",
+  license: `${SITE_URL}/contact`,
+  acquireLicensePage: `${SITE_URL}/contact`,
 });
 
 const jsonLdFor = (path) => {
